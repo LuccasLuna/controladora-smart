@@ -1,0 +1,10 @@
+[
+  {
+    "nome": "Lâmpada da sala",
+    "id": "COLE_AQUI_O_DEVICE_ID",
+    "chave": "COLE_AQUI_A_LOCAL_KEY",
+    "ip": "192.168.1.50",
+    "versao": 3.5,
+    "mac": "aa:bb:cc:dd:ee:ff"
+  }
+]

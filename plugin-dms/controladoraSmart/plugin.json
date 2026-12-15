@@ -1,0 +1,12 @@
+{
+    "id": "controladoraSmart",
+    "name": "Controladora Smart",
+    "description": "Liga, desliga e muda a cor e a intensidade das lâmpadas Smart Life / Tuya pela rede local.",
+    "version": "1.0.0",
+    "author": "LuccasLuna",
+    "icon": "lightbulb",
+    "type": "widget",
+    "capabilities": ["dankbar-widget"],
+    "component": "./ControladoraSmart.qml",
+    "permissions": ["settings_read", "settings_write", "process"]
+}
